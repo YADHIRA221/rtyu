@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hayu - Cotizar</title>
+
+    <link rel="stylesheet" href="cotizar.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+<div class="logo">
+    <img src="LOGO.png" alt="Logo">
+
+    <div>
+        <h2>Hayu</h2>
+        <p>Tú lo necesitas, nosotros lo creamos</p>
+    </div>
+</div>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+</nav>
+
+<a class="btn-cotizar" href="cotizar.html">
+    Cotizar ahora
+</a>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h1>Cotiza tu idea</h1>
+        <h2>¡Es muy fácil!</h2>
+
+        <p>
+            Completa el formulario y recibe una propuesta
+            personalizada para tu proyecto.
+        </p>
+
+        <div class="beneficios">
+
+            <div class="beneficio">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>Respuesta rápida</span>
+            </div>
+
+            <div class="beneficio">
+                <i class="fa-solid fa-shield-heart"></i>
+                <span>100% personalizado</span>
+            </div>
+
+            <div class="beneficio">
+                <i class="fa-solid fa-lock"></i>
+                <span>Seguro y confiable</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="hero-img">
+
+    <div class="slider">
+
+        <img src="torta 2 coti.jpg" class="slide" alt="">
+        <img src="decoracion cotizacion.jpg" class="slide" alt="">
+        <img src="maqueta cotizacion.png" class="slide" alt="">
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- FORMULARIO -->
+
+<section class="cotizacion">
+
+    <div class="formulario">
+
+        <h2>Cuéntanos sobre tu proyecto</h2>
+
+        <div class="fila">
+
+            <div class="campo">
+                <label>Nombre completo *</label>
+                <input type="text" placeholder="Ej. Juan Pérez">
+            </div>
+
+            <div class="campo">
+                <label>Correo electrónico *</label>
+                <input type="email" placeholder="Ej. juan@gmail.com">
+            </div>
+
+        </div>
+
+        <div class="fila">
+
+            <div class="campo">
+                <label>Número / WhatsApp *</label>
+                <input type="text" placeholder="987654321">
+            </div>
+
+            <div class="campo">
+
+                <label>Tipo de servicio</label>
+
+                <div class="servicios-box">
+
+                    <div class="servicios-box">
+
+    <label class="servicio-card">
+        <input type="radio" name="servicio">
+        <img src="reposteria coti.jpg" alt="">
+        <span>Repostería</span>
+    </label>
+
+    <label class="servicio-card">
+        <input type="radio" name="servicio">
+        <img src="globos.jpg" alt="">
+        <span>Decoración</span>
+    </label>
+
+    <label class="servicio-card">
+        <input type="radio" name="servicio">
+        <img src="maqueta coti.jpg" alt="">
+        <span>Proyectos</span>
+    </label>
+
+    <label class="servicio-card">
+        <input type="radio" name="servicio">
+        <img src="decoracion pedido.jpg" alt="">
+        <span>Eventos</span>
+    </label>
+
+    
+</div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="campo">
+            <label>Fecha del evento</label>
+            <input type="date">
+        </div>
+
+        <div class="campo">
+            <label>Cuéntanos los detalles</label>
+            <textarea rows="5"></textarea>
+        </div>
+
+        <div class="campo">
+            <label>¿Tienes imágenes de referencia?</label>
+            <input type="file">
+        </div>
+
+        <button class="btn-enviar" onclick="enviarFormulario()">
+    Enviar mi solicitud
+</button>
+
+    </div>
+
+<script>
+
+function enviarFormulario(){
+
+    let nombre = document.querySelector('input[type="text"]').value;
+    let correo = document.querySelector('input[type="email"]').value;
+
+    if(nombre === "" || correo === ""){
+        alert("Completa los campos obligatorios.");
+        return;
+    }
+
+    alert("Solicitud enviada correctamente.");
+
+}
+
+</script>
+
+    <div class="resumen">
+
+        <h3>Resumen de tu solicitud</h3>
+        
+        <div class="cupcake-resumen">
+        <img src="cupcake resumen.jpg" alt="Cupcake">
+</div>
+        <p>
+            Enviaremos tu cotización personalizada
+            a tu correo o WhatsApp.
+        </p>
+
+        <ul>
+            <li>Propuesta a medida</li>
+            <li>Precios competitivos</li>
+            <li>Materiales de calidad</li>
+            <li>Entrega puntual garantizada</li>
+        </ul>
+
+        <div class="ayuda">
+
+            <h4>¿Necesitas ayuda?</h4>
+
+            <p>
+                Podemos ayudarte por WhatsApp.
+            </p>
+
+            <a href="https://wa.me/51968125512" target="_blank" class="btn-whatsapp">
+    <i class="fa-brands fa-whatsapp"></i>
+    Chatear por WhatsApp
+</a> 
+
+<script>
+function abrirWhatsapp(){
+    window.open(
+        "https://wa.me/51968125512?text=Hola%20Hayu,%20quisiera%20más%20información%20sobre%20sus%20servicios.",
+        "_blank"
+    );
+}
+</script>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- IDEAS -->
+
+<section class="ideas">
+
+    <h2>Ideas que podemos crear juntos</h2>
+
+    <div class="ideas-grid">
+
+        <div class="idea">
+            <img src="torta tematica.jpeg" alt="">
+            <p>Tortas temáticas</p>
+        </div>
+
+        <div class="idea">
+            <img src="cupcakes personalizados.jpeg" alt="">
+            <p>Cupcakes personalizados</p>
+        </div>
+
+        <div class="idea">
+            <img src="decoracion con globos.jpeg" alt="">
+            <p>Decoración con globos</p>
+        </div>
+
+        <div class="idea">
+            <img src="maquetas 3d.jpeg" alt="">
+            <p>Maquetas 3D</p>
+        </div>
+
+        <div class="idea">
+            <img src="candy bar.jpg" alt="">
+            <p>Candy Bar</p>
+        </div>
+
+        <div class="idea">
+            <img src="ambientaciones jpg.jpg" alt="">
+            <p>Ambientaciones</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-logo">
+        <img src="img/LOGO.png" alt="">
+        <h3>Hayu</h3>
+        <p>Tú lo necesitas, nosotros lo creamos</p>
+    </div>
+
+    <div>
+        <h4>Enlaces</h4>
+        <a href="#">Inicio</a>
+        <a href="#">Servicios</a>
+        <a href="#">Galería</a>
+        <a href="#">Nosotros</a>
+        <a href="#">Contacto</a>
+    </div>
+
+    <div>
+        <h4>Servicios</h4>
+        <a href="#">Repostería</a>
+        <a href="#">Decoración</a>
+        <a href="#">Proyectos</a>
+        <a href="#">Eventos</a>
+    </div>
+
+    <div>
+        <h4>Ayuda</h4>
+        <a href="#">Preguntas frecuentes</a>
+        <a href="#">Términos y condiciones</a>
+        <a href="#">Política de privacidad</a>
+    </div>
+
+    <div>
+        <h4>Contáctanos</h4>
+        <p>968 125 512</p>
+        <p>hayuparati@gmail.com</p>
+        <p>Lima - Perú</p>
+    </div>
+
+</footer>
+
+</body>
+</html>
